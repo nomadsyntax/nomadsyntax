@@ -1,4 +1,4 @@
-# Geovanny
+# Geovanny Pimentel
 
 I run an IT service desk and automate the work that fills it. I'm the Service Desk Operations Lead at Zelis, working
 mostly with Microsoft 365, Entra ID, Intune, Okta, PowerShell and the Microsoft Graph API.
