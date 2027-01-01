@@ -6,6 +6,7 @@ mostly with Microsoft 365, Entra ID, Intune, Okta, PowerShell and the Microsoft 
 - **[Portfolio](https://nomadsyntax.github.io)**: my work and homelab projects, with the details
 - **[Resume (PDF)](https://nomadsyntax.github.io/Geovanny-Pimentel-Resume.pdf)**
 - **[Homelab write-up](https://github.com/nomadsyntax/homelab)**: automatic failover, AI agents with limits, and what broke
+- **[Access by role](https://github.com/nomadsyntax/access-by-role)**: PowerShell that plans Entra ID access when people join, move or leave
 - **[LinkedIn](https://www.linkedin.com/in/geovanny-pimentel)**
 
 ## Security practice
