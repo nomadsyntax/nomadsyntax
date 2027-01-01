@@ -3,9 +3,9 @@
 I run an IT service desk and automate the work that fills it. I'm the Service Desk Operations Lead at Zelis, working
 mostly with Microsoft 365, Entra ID, Intune, Okta, PowerShell and the Microsoft Graph API.
 
-- **[Portfolio](https://nomadsyntax.github.io)**: five projects, with the details
+- **[Portfolio](https://nomadsyntax.github.io)**: my work and homelab projects, with the details
 - **[Resume (PDF)](https://nomadsyntax.github.io/Geovanny-Pimentel-Resume.pdf)**
-- **[Homelab write-up](https://github.com/nomadsyntax/homelab)**: two servers, automatic failover, and what broke
+- **[Homelab write-up](https://github.com/nomadsyntax/homelab)**: automatic failover, AI agents with limits, and what broke
 - **[LinkedIn](https://www.linkedin.com/in/geovanny-pimentel)**
 
 ## Security practice
